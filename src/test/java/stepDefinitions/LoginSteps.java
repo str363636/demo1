@@ -36,7 +36,7 @@ public class LoginSteps {
         loginPage = manager.getLoginPage();
         loginPage.enterUsername(username);
         loginPage.enterPassword(password);
- //       Thread.sleep(5000);
+//       Thread.sleep(5000);
         loginPage.clickLogin();
     }
 
